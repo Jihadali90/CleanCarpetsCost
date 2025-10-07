@@ -1,0 +1,14 @@
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Task1, lec2\Task1, lec2\obj\Debug\net9.0\Task1, lec2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Task1, lec2\Task1, lec2\obj\Debug\net9.0\Task1, lec2.AssemblyInfoInputs.cache
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Task1, lec2\Task1, lec2\obj\Debug\net9.0\Task1, lec2.AssemblyInfo.cs
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Task1, lec2\Task1, lec2\obj\Debug\net9.0\Task1, lec2.csproj.CoreCompileInputs.cache
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Task1, lec2\Task1, lec2\bin\Debug\net9.0\Task1, lec2.exe
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Task1, lec2\Task1, lec2\bin\Debug\net9.0\Task1, lec2.deps.json
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Task1, lec2\Task1, lec2\bin\Debug\net9.0\Task1, lec2.runtimeconfig.json
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Task1, lec2\Task1, lec2\bin\Debug\net9.0\Task1, lec2.dll
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Task1, lec2\Task1, lec2\bin\Debug\net9.0\Task1, lec2.pdb
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Task1, lec2\Task1, lec2\obj\Debug\net9.0\Task1, lec2.dll
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Task1, lec2\Task1, lec2\obj\Debug\net9.0\refint\Task1, lec2.dll
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Task1, lec2\Task1, lec2\obj\Debug\net9.0\Task1, lec2.pdb
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Task1, lec2\Task1, lec2\obj\Debug\net9.0\Task1, lec2.genruntimeconfig.cache
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Task1, lec2\Task1, lec2\obj\Debug\net9.0\ref\Task1, lec2.dll
