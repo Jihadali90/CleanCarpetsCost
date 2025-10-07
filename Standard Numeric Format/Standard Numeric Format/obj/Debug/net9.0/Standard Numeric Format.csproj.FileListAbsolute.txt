@@ -1,0 +1,14 @@
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Standard Numeric Format\Standard Numeric Format\bin\Debug\net9.0\Standard Numeric Format.exe
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Standard Numeric Format\Standard Numeric Format\bin\Debug\net9.0\Standard Numeric Format.deps.json
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Standard Numeric Format\Standard Numeric Format\bin\Debug\net9.0\Standard Numeric Format.runtimeconfig.json
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Standard Numeric Format\Standard Numeric Format\bin\Debug\net9.0\Standard Numeric Format.dll
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Standard Numeric Format\Standard Numeric Format\bin\Debug\net9.0\Standard Numeric Format.pdb
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Standard Numeric Format\Standard Numeric Format\obj\Debug\net9.0\Standard Numeric Format.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Standard Numeric Format\Standard Numeric Format\obj\Debug\net9.0\Standard Numeric Format.AssemblyInfoInputs.cache
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Standard Numeric Format\Standard Numeric Format\obj\Debug\net9.0\Standard Numeric Format.AssemblyInfo.cs
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Standard Numeric Format\Standard Numeric Format\obj\Debug\net9.0\Standard Numeric Format.csproj.CoreCompileInputs.cache
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Standard Numeric Format\Standard Numeric Format\obj\Debug\net9.0\Standard Numeric Format.dll
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Standard Numeric Format\Standard Numeric Format\obj\Debug\net9.0\refint\Standard Numeric Format.dll
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Standard Numeric Format\Standard Numeric Format\obj\Debug\net9.0\Standard Numeric Format.pdb
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Standard Numeric Format\Standard Numeric Format\obj\Debug\net9.0\Standard Numeric Format.genruntimeconfig.cache
+C:\Users\jihad_aly\Desktop\.net projects\tasks\Standard Numeric Format\Standard Numeric Format\obj\Debug\net9.0\ref\Standard Numeric Format.dll
